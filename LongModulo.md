@@ -8,4 +8,4 @@ LongModulo vypočítá zbytek po dělení který je vždy v rozmezí od `0` do `
 ## Využití
 ### Operátory
 * [[+|Addition]]
-* [[-|Substraction]]
+* [[-|Subtraction]]
