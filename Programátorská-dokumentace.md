@@ -24,7 +24,7 @@ Při konstrukci se nejdříve načtou `primes` do lokální proměnné `_primes`
 * [[Power|Power]]
 ##### Operátory
 * [[+|Addition]]
-* [[-|Substraction]]
+* [[-|Subtraction]]
 * [[\*|Multiplication]]
 * [[/|Division]]
 
