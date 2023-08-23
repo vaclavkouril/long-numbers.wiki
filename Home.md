@@ -11,8 +11,8 @@ bigNum je číslo odpovídající zvolenenému rozmezí při volbě navzájem ne
 primes by se měla volit na základě principů modulární aritmetiky viz Donald Knuth: Seminumerical algorithms (The Art of Computer Programming, Volume 2).
 
 ## Metody
-`ToString()` = navrátí hodnotu velkého čísla ve formátu `string`(pomalejší)
-`ToBigInteger()` = navrátí hodnotu velkého čísla ve formátu `BigInteger` ze `System.Numerics` (rychlejší)
+* `ToString()` = navrátí hodnotu velkého čísla ve formátu `string`(pomalejší)
+* `ToBigInteger()` = navrátí hodnotu velkého čísla ve formátu `BigInteger` ze `System.Numerics` (rychlejší)
 
 ### Standartní operace
 * `LongNumber a + LongNumber b` = a+b
