@@ -22,12 +22,12 @@ primes by se měla volit na základě principů modulární aritmetiky viz Donal
 * [[ToString|ToString]]
 * [[Power|Power]]
 ##### Operátory
- * \+
-*  \-
-*  \*
-*  \/
+* [[+|Addition]]
+* [[-|Substraction]]
+* [[\*|Multiplication]]
+* [[/|Division]]
 
 #### Privátní
-* LongModulo
-* StringModulo
-* StringNumAddition
+* [[LongModulo|LongModulo]]
+* [[StringModulo|StringModulo]]
+* [[StringNumAddition|StringNumAddition]]
