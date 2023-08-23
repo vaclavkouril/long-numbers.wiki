@@ -13,8 +13,8 @@ primes by se měla volit na základě principů modulární aritmetiky viz Donal
 
 ## Obsah
 ### Hodnoty
-* _primes
-* _vector
+* [[_primes|_primes]]
+* [[_vector|_vector]]
 
 ### Metody
 #### Veřejné
