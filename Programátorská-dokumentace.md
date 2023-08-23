@@ -18,9 +18,9 @@ primes by se měla volit na základě principů modulární aritmetiky viz Donal
 
 ### Metody
 #### Veřejné
-* ToBigInteger
-* ToString
-* Power
+* [[ToBigInteger|ToBigInteger]]
+* [[ToString|ToString]]
+* [[Power|Power]]
 ##### Operátory
  * \+
 *  \-
