@@ -3,4 +3,4 @@
 Celočíselně vydělí `numerator` pomocí `nominator`
 
 ## Algoritmus
-Jedná se o dělení po cifrách podobné [[StringModulo|StringModulo]] kde se musí čísla nejdříve převést z vektorů na `string` protože dělení po složkách vektorů je méně efektivní. Výsledek je vytvořen jako nové [[LongNumber|Programátorská dokumentace#LongNumber class]] které je následně vráceno.
+Pomocí [[StringNumAddition|StringNumAddition]] se přidává x-krát `nominator`, dokud [[IsGreaterOrEqual|IsGreaterOrEqual]] neurčí, že výsledný součet je větší než numerator, počet x je pak výsledkem
