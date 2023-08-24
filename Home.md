@@ -19,4 +19,4 @@ primes by se měla volit na základě principů modulární aritmetiky viz Donal
 * `LongNumber a - LongNumber b` = a-b
 * `LongNumber a \* LongNumber b` = a*b
 * `LongNumber a / LongNumber b` = a/b
-* `Power( LongNumber number, int eponent)` = number^exponent 
+* `Power( LongNumber number, int exponent)` = number^exponent 
