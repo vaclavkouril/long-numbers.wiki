@@ -32,3 +32,4 @@ Při konstrukci se nejdříve načtou `primes` do lokální proměnné `_primes`
 * [[LongModulo|LongModulo]]
 * [[StringModulo|StringModulo]]
 * [[StringNumAddition|StringNumAddition]]
+* [[IsGreaterOrEqual|IsGreaterOrEqual]]
